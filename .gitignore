@@ -3,3 +3,6 @@
 
 # Environment Variables and Secrets
 .env
+
+# Python Bytecode cached files
+**/__pycache__/
