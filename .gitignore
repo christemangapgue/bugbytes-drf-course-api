@@ -6,3 +6,6 @@
 
 # Python Bytecode cached files
 **/__pycache__/
+
+# Sqlite database files
+*.sqlite3
